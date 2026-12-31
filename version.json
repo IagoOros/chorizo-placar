@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/IagoOros/chorizo-placar/releases/download/v1.4.0/ChorizoPlacar.apk",
+  "versionCode": 6,
+  "versionName": "1.4.1",
+  "apkUrl": "https://github.com/IagoOros/chorizo-placar/releases/download/v1.4.1/ChorizoPlacar.apk",
   "releasePage": "https://github.com/IagoOros/chorizo-placar/releases/latest",
-  "notes": "Nombre oficial del app actualizado a Chorizo y nuevo Mini Control Spotify opcional en Ajustes (pausar, pasar, volver canción y atajo rápido a Spotify).",
-  "notesEs": "Nombre oficial del app actualizado a Chorizo y nuevo Mini Control Spotify opcional en Ajustes (pausar, pasar, volver canción y atajo rápido a Spotify).",
-  "notesPt": "Nome oficial do aplicativo atualizado para Chorizo e novo Mini Controle Spotify opcional em Ajustes (pausar, passar, voltar música e atalho rápido para abrir o Spotify)!"
+  "notes": "Botones del Mini Control Spotify más grandes y cómodos, ícono dinámico único (cambia entre Play y Pausa según la música) y acceso a Spotify en pantalla normal (sin pantalla dividida).",
+  "notesEs": "Botones del Mini Control Spotify más grandes y cómodos, ícono dinámico único (cambia entre Play y Pausa según la música) y acceso a Spotify en pantalla normal (sin pantalla dividida).",
+  "notesPt": "Botões do Mini Controle Spotify maiores e mais confortáveis, ícone dinâmico único (alterna entre Play e Pause conforme a música) e atalho do Spotify abrindo normalmente sem tela dividida!"
 }
