@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "apkUrl": "https://github.com/IagoOros/chorizo-placar/releases/download/v1.3.0/ChorizoPlacar.apk",
+  "versionCode": 5,
+  "versionName": "1.4.0",
+  "apkUrl": "https://github.com/IagoOros/chorizo-placar/releases/download/v1.4.0/ChorizoPlacar.apk",
   "releasePage": "https://github.com/IagoOros/chorizo-placar/releases/latest",
-  "notes": "Idioma oficial en Castellano Argentino con opción de Português en Ajustes, nuevo nombre Mesa Chorizo, ícono HD adaptativo para Android y botones de Música/Efectos del mismo tamaño.",
-  "notesEs": "Idioma oficial en Castellano Argentino con opción de Português en Ajustes, nuevo nombre Mesa Chorizo, ícono HD adaptativo para Android y botones de Música/Efectos del mismo tamaño.",
-  "notesPt": "Idioma oficial em Castelhano Argentino com opção de trocar para Português em Ajustes (Escadinha, Escova, Três de Nove, Dois de Sete), novo nome Mesa Chorizo, ícone em alta definição e botões de Música/Efeitos do mesmo tamanho!"
+  "notes": "Nombre oficial del app actualizado a Chorizo y nuevo Mini Control Spotify opcional en Ajustes (pausar, pasar, volver canción y atajo rápido a Spotify).",
+  "notesEs": "Nombre oficial del app actualizado a Chorizo y nuevo Mini Control Spotify opcional en Ajustes (pausar, pasar, volver canción y atajo rápido a Spotify).",
+  "notesPt": "Nome oficial do aplicativo atualizado para Chorizo e novo Mini Controle Spotify opcional em Ajustes (pausar, passar, voltar música e atalho rápido para abrir o Spotify)!"
 }
