@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5.0",
-  "apkUrl": "https://github.com/IagoOros/chorizo-placar/releases/download/v1.5.0/ChorizoPlacar.apk",
+  "versionCode": 8,
+  "versionName": "1.5.1",
+  "apkUrl": "https://github.com/IagoOros/chorizo-placar/releases/download/v1.5.1/ChorizoPlacar.apk",
   "releasePage": "https://github.com/IagoOros/chorizo-placar/releases/latest",
-  "notes": "Botón Play/Pausa de Spotify corregido (alterna correctamente sin volver solo), revisión completa del Castellano Argentino y rediseño visual equilibrado para 2, 3 y 4 jugadores en todas las pantallas.",
-  "notesEs": "Botón Play/Pausa de Spotify corregido (alterna correctamente sin volver solo), revisión completa del Castellano Argentino y rediseño visual equilibrado para 2, 3 y 4 jugadores en todas las pantallas.",
-  "notesPt": "Botão Play/Pause do Spotify corrigido (alterna certinho entre ▶ e ⏸ sem voltar sozinho), revisão 100% do Castelhano Argentino e polimento visual de layout equilibrado para 2, 3 e 4 jogadores em todas as telas!"
+  "notes": "Reglas oficiales corregidas y ampliadas: Dos de Siete (exactamente igual a 7), mesa inicial sumando 30 = 2 Escobas, y nueva guía completa paso a paso de Cómo se Juega (reparto, valores y suma de 15).",
+  "notesEs": "Reglas oficiales corregidas y ampliadas: Dos de Siete (exactamente igual a 7), mesa inicial sumando 30 = 2 Escobas, y nueva guía completa paso a paso de Cómo se Juega (reparto, valores y suma de 15).",
+  "notesPt": "Regras oficiais corrigidas e ampliadas: Dois de Sete (exatamente igual a 7), mesa inicial somando 30 = 2 Escovas, e novo guia completo passo a passo de Como Jogar (distribuição, valores das cartas e soma 15)!"
 }
