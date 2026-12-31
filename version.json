@@ -1,7 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/IagoOros/chorizo-placar/releases/download/v1.2.0/ChorizoPlacar.apk",
+  "versionCode": 4,
+  "versionName": "1.3.0",
+  "apkUrl": "https://github.com/IagoOros/chorizo-placar/releases/download/v1.3.0/ChorizoPlacar.apk",
   "releasePage": "https://github.com/IagoOros/chorizo-placar/releases/latest",
-  "notes": "Modo tela cheia imersiva (sem barra de notificações/relógio), selo do topo centralizado, tema Azul com paleta da Bandeira da Argentina e sistema automático de atualização dentro do app!"
+  "notes": "Idioma oficial en Castellano Argentino con opción de Português en Ajustes, nuevo nombre Mesa Chorizo, ícono HD adaptativo para Android y botones de Música/Efectos del mismo tamaño.",
+  "notesEs": "Idioma oficial en Castellano Argentino con opción de Português en Ajustes, nuevo nombre Mesa Chorizo, ícono HD adaptativo para Android y botones de Música/Efectos del mismo tamaño.",
+  "notesPt": "Idioma oficial em Castelhano Argentino com opção de trocar para Português em Ajustes (Escadinha, Escova, Três de Nove, Dois de Sete), novo nome Mesa Chorizo, ícone em alta definição e botões de Música/Efeitos do mesmo tamanho!"
 }
