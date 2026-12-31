@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.1",
-  "apkUrl": "https://github.com/IagoOros/chorizo-placar/releases/download/v1.4.1/ChorizoPlacar.apk",
+  "versionCode": 7,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/IagoOros/chorizo-placar/releases/download/v1.5.0/ChorizoPlacar.apk",
   "releasePage": "https://github.com/IagoOros/chorizo-placar/releases/latest",
-  "notes": "Botones del Mini Control Spotify más grandes y cómodos, ícono dinámico único (cambia entre Play y Pausa según la música) y acceso a Spotify en pantalla normal (sin pantalla dividida).",
-  "notesEs": "Botones del Mini Control Spotify más grandes y cómodos, ícono dinámico único (cambia entre Play y Pausa según la música) y acceso a Spotify en pantalla normal (sin pantalla dividida).",
-  "notesPt": "Botões do Mini Controle Spotify maiores e mais confortáveis, ícone dinâmico único (alterna entre Play e Pause conforme a música) e atalho do Spotify abrindo normalmente sem tela dividida!"
+  "notes": "Botón Play/Pausa de Spotify corregido (alterna correctamente sin volver solo), revisión completa del Castellano Argentino y rediseño visual equilibrado para 2, 3 y 4 jugadores en todas las pantallas.",
+  "notesEs": "Botón Play/Pausa de Spotify corregido (alterna correctamente sin volver solo), revisión completa del Castellano Argentino y rediseño visual equilibrado para 2, 3 y 4 jugadores en todas las pantallas.",
+  "notesPt": "Botão Play/Pause do Spotify corrigido (alterna certinho entre ▶ e ⏸ sem voltar sozinho), revisão 100% do Castelhano Argentino e polimento visual de layout equilibrado para 2, 3 e 4 jogadores em todas as telas!"
 }
