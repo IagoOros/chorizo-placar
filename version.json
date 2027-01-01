@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5.1",
-  "apkUrl": "https://github.com/IagoOros/chorizo-placar/releases/download/v1.5.1/ChorizoPlacar.apk",
+  "versionCode": 9,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/IagoOros/chorizo-placar/releases/download/v1.6.0/ChorizoPlacar.apk",
   "releasePage": "https://github.com/IagoOros/chorizo-placar/releases/latest",
-  "notes": "Reglas oficiales corregidas y ampliadas: Dos de Siete (exactamente igual a 7), mesa inicial sumando 30 = 2 Escobas, y nueva guía completa paso a paso de Cómo se Juega (reparto, valores y suma de 15).",
-  "notesEs": "Reglas oficiales corregidas y ampliadas: Dos de Siete (exactamente igual a 7), mesa inicial sumando 30 = 2 Escobas, y nueva guía completa paso a paso de Cómo se Juega (reparto, valores y suma de 15).",
-  "notesPt": "Regras oficiais corrigidas e ampliadas: Dois de Sete (exatamente igual a 7), mesa inicial somando 30 = 2 Escovas, e novo guia completo passo a passo de Como Jogar (distribuição, valores das cartas e soma 15)!"
+  "notes": "Soporte responsivo completo para cualquier pantalla: celulares chicos, grandes, plegables y tablets en vertical u horizontal (modo mesa de 2 columnas en tablets).",
+  "notesEs": "Soporte responsivo completo para cualquier pantalla: celulares chicos, grandes, plegables y tablets en vertical u horizontal (modo mesa de 2 columnas en tablets).",
+  "notesPt": "Suporte responsivo completo para qualquer tela: celulares pequenos, grandes, dobráveis e tablets em pé ou deitados (modo mesa em 2 colunas para tablets)!"
 }
